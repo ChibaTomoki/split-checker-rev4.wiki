@@ -86,3 +86,5 @@ try {
   "printWidth": 120
 }
 ```
+
+12. `yarn add mongoose dotenv`
