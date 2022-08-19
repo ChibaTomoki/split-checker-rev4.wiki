@@ -84,6 +84,7 @@ try {
 ```
 
 12. `yarn add mongoose dotenv`
+13. `yarn add cors`
 
 ## はまったところ
 - mongoDBでコレクション名に単数形を使うと自動的に複数形の英語に変換されるみたい
