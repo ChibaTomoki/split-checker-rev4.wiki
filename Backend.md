@@ -1,4 +1,4 @@
-# backend
+# Backend
 
 ## 環境構築
 
